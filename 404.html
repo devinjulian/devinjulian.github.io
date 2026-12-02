@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Algo Trading Center</title>
+<link rel="icon" href="data:,">
+<style>body{font:1.125rem/1.6 system-ui,sans-serif;max-width:36rem;margin:20vh auto 0;padding:0 1.5rem}</style>
+<script>
+document.write('<noscript>');
+var known = {"/":"/","/forex":"/forex","/forex/omnicor":"/forex/omnicor","/forex/cenith":"/forex/cenith","/forex/golden":"/forex/golden","/ai-agent":"/ai-agent","/exclusive":"/exclusive","/about":"/about","/how-it-works":"/how-it-works","/faq":"/faq","/contact":"/contact","/risk-disclosure":"/risk-disclosure","/terms":"/terms","/privacy":"/privacy","/refunds":"/refunds","/membership":"/exclusive","/proof":"/forex","/crypto-futures-signals":"/forex","/founding-members":"/forex","/pricing":"/forex","/results":"/forex","/polymarket":"/forex","/polybot":"/forex","/products":"/forex","/products/omnicor":"/forex/omnicor","/products/cenith":"/forex/cenith","/products/golden":"/forex/golden","/404":"/"};
+function end(path) {
+  var key = path.toLowerCase().replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/+$/, '');
+  return "https://algotradingcenter.ai" + (known[key || '/'] || path);
+}
+function send(url) {
+  addEventListener('DOMContentLoaded', function () {
+    var a = document.getElementById('go');
+    a.href = url;
+    a.textContent = "Go to algotradingcenter.ai";
+  });
+  location.replace(url);
+}
+send(end(location.pathname) + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="0; url=https://algotradingcenter.ai/">
+<noscript></noscript>
+</head>
+<body>
+<main>
+<p>Algo Trading Center is now at algotradingcenter.ai.</p>
+<p><a id="go" href="https://algotradingcenter.ai/">Go to algotradingcenter.ai</a></p>
+</main>
+</body>
+</html>
